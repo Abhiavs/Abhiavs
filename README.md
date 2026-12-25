@@ -5,7 +5,7 @@
 
 **Embedded Systems · Software Development · IoT**
 
-Electronics and Communication Engineering | SRM University | 2027
+B.Tech in Electronics and Communication Engineering | 2023–2027
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhilaash-vaizurs)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhiavs?tab=repositories)
@@ -85,11 +85,7 @@ Focused on building reliable solutions that connect hardware and software, with 
 
 </div>
 
-<div align="center">
 
-<img width="85%" src="https://streak-stats.demolab.com?user=Abhiavs&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 ---
 
