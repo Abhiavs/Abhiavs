@@ -95,6 +95,17 @@ Focused on building reliable solutions that connect hardware and software, with 
 
 <div align="center">
 
+  
+## Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhiavs/Abhiavs/output/github-snake-dark.svg"/>
+    <img width="100%" alt="Contribution Snake" src="https://raw.githubusercontent.com/Abhiavs/Abhiavs/output/github-snake.svg"/>
+  </picture>
+</div>
+
+
 **Building at the intersection of hardware and software.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164B76,100:6366F1&height=80&section=footer"/>
